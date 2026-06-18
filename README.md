@@ -1,5 +1,7 @@
 # ASIC Acceleration for Graph Convolutional Neural Networks (GCNs)
 
+🌐 **Live Website**: [https://asic-gcn.pages.dev](https://asic-gcn.pages.dev)
+
 ## Overview
 This repository contains the RTL design, synthesis, and physical implementation of a low-power, high-throughput ASIC module specifically designed to accelerate Graph Convolutional Neural Network (GCN) inference. 
 
